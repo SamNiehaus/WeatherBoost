@@ -1,0 +1,5 @@
+name: WeatherBoost
+version: 1.0.0
+main: com.example.weatherboost.WeatherBoostPlugin
+api-version: '1.21'
+description: Makes rain (and snow) happen much more often.

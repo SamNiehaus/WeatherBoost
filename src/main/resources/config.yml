@@ -1,0 +1,7 @@
+# Length of the dry (clear) periods between rainstorms, in ticks.
+# 20 ticks = 1 second, 1200 ticks = 1 minute, 24000 ticks = 1 Minecraft day.
+# Vanilla: 12000 - 180000 (it rains about 15% of the time).
+# Rain itself keeps its vanilla length (12000 - 24000, average 18000).
+# 6000 - 18000 gives it rain about 60% of the time.
+clear-min-ticks: 6000
+clear-max-ticks: 18000
